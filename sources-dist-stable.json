@@ -3277,7 +3277,7 @@
     "meta": "https://raw.githubusercontent.com/quorle/ioBroker.smartloadmanager/main/io-package.json",
     "icon": "https://raw.githubusercontent.com/quorle/ioBroker.smartloadmanager/main/admin/smartloadmanager.png",
     "type": "logic",
-    "version": "0.1.0"
+    "version": "0.4.1"
   },
   "smartm": {
     "meta": "https://raw.githubusercontent.com/strulli85/ioBroker.smartm/main/io-package.json",
